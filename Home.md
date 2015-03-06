@@ -8,9 +8,7 @@ Useful links
 
 [OAuth2 with Scribe](https://oneminutedistraction.wordpress.com/2014/04/29/using-oauth-for-your-javaee-login/)
 
-Alternative?
-
-[OAuth2 w/o Scribe](https://github.com/mdanter/OAuth2v1)
+[OAuth2 w/o Scribe](https://github.com/mdanter/OAuth2v1) (Alternative?)
 
 ***
 
