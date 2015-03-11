@@ -10,6 +10,8 @@ Useful links
 
 [OAuth2 w/o Scribe](https://github.com/mdanter/OAuth2v1) (Alternative?)
 
+[OAuth with Google](https://developers.google.com/api-client-library/java/google-oauth-java-client/reference/1.19.0/com/google/api/client/auth/oauth2/AuthorizationCodeFlow#createAndStoreCredential(com.google.api.client.auth.oauth2.TokenResponse, java.lang.String))
+
 ***
 
 [Google API Explorer](https://developers.google.com/apis-explorer/#p/youtube/v3/)
