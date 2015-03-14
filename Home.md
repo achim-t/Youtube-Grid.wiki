@@ -12,6 +12,8 @@ Useful links
 
 [OAuth with Google](https://developers.google.com/api-client-library/java/google-oauth-java-client/reference/1.19.0/com/google/api/client/auth/oauth2/AuthorizationCodeFlow#createAndStoreCredential(com.google.api.client.auth.oauth2.TokenResponse, java.lang.String))
 
+[Shutdown hook for java web application](http://stackoverflow.com/questions/1549924/shutdown-hook-for-java-web-application)
+
 ***
 
 [Google API Explorer](https://developers.google.com/apis-explorer/#p/youtube/v3/)
