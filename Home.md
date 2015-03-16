@@ -26,19 +26,18 @@ http://stackoverflow.com/questions/4112686/how-to-use-servlets-and-ajax
 GET https://www.googleapis.com/youtube/v3/channels?part=id&mine=true
 
 
-{
- "kind": "youtube#channelListResponse",
- "etag": "\"9iWEWaGPvvCMMVNTPHF9GiusHJA/xc62bVY5TIMaZofz1DWcjaKarIs\"",
- "pageInfo": {
-  "totalResults": 1,
-  "resultsPerPage": 1
- },
- "items": [
-  {
-
-   "kind": "youtube#channel",
-   "etag": "\"9iWEWaGPvvCMMVNTPHF9GiusHJA/6OKBNJ38v4T235zEbsvAapbD7UI\"",
-   "id": "UCxthdj6BtozwYyvhKa4cgSQ"
-  }
- ]
-}
+    {
+     "kind": "youtube#channelListResponse",
+     "etag": "\"9iWEWaGPvvCMMVNTPHF9GiusHJA/xc62bVY5TIMaZofz1DWcjaKarIs\"",
+     "pageInfo": {
+      "totalResults": 1,
+      "resultsPerPage": 1
+     },
+     "items": [
+      {
+       "kind": "youtube#channel",
+       "etag": "\"9iWEWaGPvvCMMVNTPHF9GiusHJA/6OKBNJ38v4T235zEbsvAapbD7UI\"",
+       "id": "UCxthdj6BtozwYyvhKa4cgSQ"
+      }
+     ]
+    }
