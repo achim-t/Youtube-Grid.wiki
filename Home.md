@@ -37,7 +37,7 @@ GET https://www.googleapis.com/youtube/v3/channels?part=id&mine=true
       {
        "kind": "youtube#channel",
        "etag": "\"9iWEWaGPvvCMMVNTPHF9GiusHJA/6OKBNJ38v4T235zEbsvAapbD7UI\"",
-       "id": "UCxthdj6BtozwYyvhKa4cgSQ"
+       **"id": "UCxthdj6BtozwYyvhKa4cgSQ"**
       }
      ]
     }
