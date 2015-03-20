@@ -41,3 +41,5 @@ GET https://www.googleapis.com/youtube/v3/channels?part=id&mine=true
       }
      ]
     }
+
+[Deploying Java Applications to Heroku from Eclipse or IntelliJ IDEA](https://devcenter.heroku.com/articles/deploying-java-applications-to-heroku-from-eclipse-or-intellij-idea)
