@@ -1,0 +1,1 @@
+[JPA 2.0 with EclipseLink - Tutorial](http://www.vogella.com/tutorials/JavaPersistenceAPI/article.html)
