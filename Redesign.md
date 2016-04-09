@@ -39,5 +39,5 @@
 ## DB
  
 + [PouchDB](https://pouchdb.com/) maybe Sync over multiple Devices
-    + [Building an Offline First App with PouchDB](http://www.sitepoint.com/building-offline-first-app-pouchdb/)
+    + [Tutorial: Building an Offline First App with PouchDB](http://www.sitepoint.com/building-offline-first-app-pouchdb/)
     + [angular-pouchdb](https://github.com/angular-pouchdb/angular-pouchdb)
