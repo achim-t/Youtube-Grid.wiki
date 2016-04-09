@@ -2,6 +2,9 @@
 
 ## Angular ?
 + [https://angular.io/](https://angular.io/)
++ https://thinkster.io/a-better-way-to-learn-angularjs
++ [AngularJS for Test-Driven Development](http://code.tutsplus.com/articles/new-course-angularjs-for-test-driven-development--cms-24345)
++ [https://docs.angularjs.org/api](https://docs.angularjs.org/api)
 
 ## YT API
 
