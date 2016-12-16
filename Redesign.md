@@ -11,8 +11,10 @@
 
 
 + Get Video Details For IDs (comma separated list):
-
-        GET https://www.googleapis.com/youtube/v3/videos?part=snippet%2CcontentDetails&id=qlirTrakTbE&key={YOUR_API_KEY}
+```
+GET https://www.googleapis.com/youtube/v3/videos?part=snippet%2CcontentDetails&id=qlirTrakTbE&key=
+```
+{YOUR_API_KEY}
 
 + Get Channel ~~Details~~ContentDetails (comma separated list):
 
