@@ -8,17 +8,20 @@
 
 ## YT API
 
-+ Get Videos For Channel: 
+~~+ Get Videos For Channel: 
 
-        GET https://www.googleapis.com/youtube/v3/search?part=id&channelId=UCSpvjDk06HLxBaw8sZw7SkA&order=date&type=youtube%23video&key={YOUR_API_KEY}
+        GET https://www.googleapis.com/youtube/v3/search?part=id&channelId=UCSpvjDk06HLxBaw8sZw7SkA&order=date&type=youtube%23video&key={YOUR_API_KEY}~~
 
 + Get Video Details For IDs (comma separated list):
 
         GET https://www.googleapis.com/youtube/v3/videos?part=snippet%2CcontentDetails&id=qlirTrakTbE&key={YOUR_API_KEY}
 
-+ Get Channel Details (comma separated list):
++ Get Channel ~~Details~~ContentDetails (comma separated list):
 
-        GET https://www.googleapis.com/youtube/v3/channels?part=snippet&id=UC0aanx5rpr7D1M7KCFYzrLQ%2CUCSpvjDk06HLxBaw8sZw7SkA&key={YOUR_API_KEY}
+        ~~GET https://www.googleapis.com/youtube/v3/channels?part=snippet&id=UC0aanx5rpr7D1M7KCFYzrLQ%2CUCSpvjDk06HLxBaw8sZw7SkA&key={YOUR_API_KEY}~~
+        GET https://www.googleapis.com/youtube/v3/channels?part=contentDetails&id=UC29ju8bIPH5as8OGnQzwJyA&key={YOUR_API_KEY}
+
+This gets the channel's upload playlist (among other things)
 
 + Get Subscription:
     + For Public Subscriptions:
