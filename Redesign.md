@@ -18,22 +18,29 @@ GET https://www.googleapis.com/youtube/v3/videos?part=snippet%2CcontentDetails&i
 
 + Get Channel ~~Details~~ContentDetails (comma separated list):
 
-        GET https://www.googleapis.com/youtube/v3/channels?part=contentDetails&id=UC29ju8bIPH5as8OGnQzwJyA&key={YOUR_API_KEY}
+```
+GET https://www.googleapis.com/youtube/v3/channels?part=contentDetails&id=UC29ju8bIPH5as8OGnQzwJyA&key={YOUR_API_KEY}
+```
 
 This gets the channel's upload playlist (among other things)
 
 + Get Playlist Item 
 
-        GET https://www.googleapis.com/youtube/v3/playlistItems?part=snippet&playlistId=UU29ju8bIPH5as8OGnQzwJyA&key={YOUR_API_KEY}
+```
+GET https://www.googleapis.com/youtube/v3/playlistItems?part=snippet&playlistId=UU29ju8bIPH5as8OGnQzwJyA&key={YOUR_API_KEY}
+```
 
 + Get Subscription:
-    + For Public Subscriptions:
+  + For Public Subscriptions:
 
-            GET https://www.googleapis.com/youtube/v3/subscriptions?part=snippet&channelId={CHANNEL_ID}&key={YOUR_API_KEY}
-    
-    + For Private Subscriptions (needs OAuth beforehand):
- 
-            GET https://www.googleapis.com/youtube/v3/subscriptions?part=snippet&mine=true&key={YOUR_API_KEY}
+```
+GET https://www.googleapis.com/youtube/v3/subscriptions?part=snippet&channelId={CHANNEL_ID}&key={YOUR_API_KEY}
+```
+   
+  + For Private Subscriptions (needs OAuth beforehand):
+```
+GET https://www.googleapis.com/youtube/v3/subscriptions?part=snippet&mine=true&key={YOUR_API_KEY}
+```
 
 `<script src="https://apis.google.com/js/client.js?onload=googleApiClientReady"></script>`
 `var request = gapi.client.youtube.channels.list`
