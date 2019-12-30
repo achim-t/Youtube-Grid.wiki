@@ -43,7 +43,6 @@
 
 ```
 
-This gets the channel's upload playlist (among other things)
 ### Search Videos for Channel
 
 ```js
@@ -66,7 +65,7 @@ Gets all necessary information on videos except length.
     return gapi.client.youtube.videos.list({
       "part": "contentDetails",
       "id": "VIDEO_ID_1,VIDEO_ID_2,VIDEO_ID_3",
-      "fields": "kind,nextPageToken,items(id,contentDetails(duration))"
+      "fields": "kind,nextPageToken,items(id,contentDetails/duration)"
     })
 ```
 
