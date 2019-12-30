@@ -12,32 +12,62 @@
 ### Get Subscription:
 #### For Public Subscriptions:
 
-```
-GET https://www.googleapis.com/youtube/v3/subscriptions?part=snippet&channelId={CHANNEL_ID}&key={YOUR_API_KEY}
+```js
+    return gapi.client.youtube.subscriptions.list({
+      "part": "snippet",
+      "channelId": "CHANNEL_ID",
+      "fields": "kind,nextPageToken,items(snippet/resourceId)"
+    })
+
 ```
    
 #### For Private Subscriptions (needs OAuth beforehand):
-```
-GET https://www.googleapis.com/youtube/v3/subscriptions?part=snippet&mine=true&key={YOUR_API_KEY}
+```js
+    return gapi.client.youtube.subscriptions.list({
+      "part": "snippet",
+      "mine": true,
+      "fields": "kind,nextPageToken,items(snippet/resourceId)"
+    })
+
 ```
 ### Get Channel ContentDetails (comma separated list):
 
-```
-GET https://www.googleapis.com/youtube/v3/channels?part=contentDetails&id=UC29ju8bIPH5as8OGnQzwJyA&key={YOUR_API_KEY}
+```js
+    return gapi.client.youtube.channels.list({
+      "part": "snippet",
+      "id": "CHANNEL_ID_1,CHANNEL_ID_2",
+      "maxResults": 1,
+      "pageToken": "",
+      "fields": "kind,nextPageToken,items(kind,id,snippet(title,description,thumbnails/medium))"
+    })
+
 ```
 
 This gets the channel's upload playlist (among other things)
-### Get Playlist Item 
+### Search Videos for Channel
 
-```
-GET https://www.googleapis.com/youtube/v3/playlistItems?part=snippet&playlistId=UU29ju8bIPH5as8OGnQzwJyA&key={YOUR_API_KEY}
+```js
+return gapi.client.youtube.search.list({
+      "part": "snippet",
+      "channelId": "CHANNEL_ID",
+      "maxResults": 1,
+      "order": "date",
+      "pageToken": "",
+      "publishedAfter": "",
+      "type": "video",
+      "fields": "kind,nextPageToken,items(id,snippet(publishedAt,title,description,thumbnails/medium))"
+    })
 ```
 Gets all necessary information on videos except length.
 
 ### Get Video Details For IDs (comma separated list):
-```
-GET https://www.googleapis.com/youtube/v3/videos?part=contentDetails&id=qlirTrakTbE&key=
-{YOUR_API_KEY}
+
+```js
+    return gapi.client.youtube.videos.list({
+      "part": "contentDetails",
+      "id": "VIDEO_ID_1,VIDEO_ID_2,VIDEO_ID_3",
+      "fields": "kind,nextPageToken,items(id,contentDetails(duration))"
+    })
 ```
 
 
