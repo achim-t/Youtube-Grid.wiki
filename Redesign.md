@@ -54,7 +54,7 @@ return gapi.client.youtube.search.list({
       "pageToken": "",
       "publishedAfter": "",
       "type": "video",
-      "fields": "kind,nextPageToken,items(id,snippet(publishedAt,title,description,thumbnails/medium))"
+      "fields": "kind,nextPageToken,items(id,snippet(channelId,publishedAt,title,description,thumbnails/medium))"
     })
 ```
 Gets all necessary information on videos except length.
